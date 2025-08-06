@@ -1,0 +1,40 @@
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+
+# Arquivos de teste
+*.test
+
+# Cache do Go
+*.out
+
+# Diretórios de dependências
+vendor/
+
+# Arquivos de upload (opcional)
+uploads/*.csv
+uploads/*.txt
+
+# Arquivos de output
+outputs/*
+
+# Arquivos de log
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporários
+tmp/
+temp/

@@ -1,0 +1,4 @@
+Index,Name,Description,Brand,Category,Price,Currency,Stock,EAN,Color,Size,Availability,InternalID
+1,Notebook Dell,Laptop Dell Inspiron 15,Dell,Eletrônicos,2500,BRL,10,1234567890123,Preto,15.6,Disponível,1001
+2,Mouse Logitech,Mouse sem fio Logitech MX,Logitech,Acessórios,150,BRL,25,2345678901234,Preto,Médio,Disponível,1002
+3,Teclado Mecânico,Teclado mecânico RGB,Corsair,Acessórios,300,BRL,15,3456789012345,RGB,Full,Disponível,1003
